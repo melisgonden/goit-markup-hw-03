@@ -9,9 +9,7 @@ h2,
 h3,
 h4,
 h5,
-h6 {
-  margin: 0;
-}
+h6,
 p {
   margin: 0;
 }
@@ -34,6 +32,10 @@ img {
   width: 1158px;
   margin: 0 auto;
   padding: 0 15px;
+}
+
+.section {
+  padding: 120px 0;
 }
 
 .page-header {
@@ -132,6 +134,7 @@ img {
   margin: 0 auto;
   border: none;
   border-radius: 4px;
+  font-family: "Roboto", sans-serif;
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
@@ -144,10 +147,6 @@ img {
 .hero-button:hover,
 .hero-button:focus {
   background-color: #404bbf;
-}
-
-.features {
-  padding: 120px 0;
 }
 
 .features-list {
@@ -175,7 +174,6 @@ img {
 }
 
 .team {
-  padding: 120px 0;
   background-color: #f4f4fd;
 }
 
@@ -220,10 +218,6 @@ img {
   line-height: 1.5;
   text-align: center;
   letter-spacing: 0.02em;
-}
-
-.portfolio {
-  padding: 120px 0;
 }
 
 .portfolio-list {
